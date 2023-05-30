@@ -1,1 +1,0 @@
-**[Patreon](https://patreon.com/deathsave)** / **[Discord](https://discord.gg/wwH7DQc)**
